@@ -1,6 +1,5 @@
 # XOR utilities.
 # XOR is the workhorse of symmetric encryption — combining key material with plaintext.
-# Implement: xor_bytes(a: bytes, b: bytes) -> bytes
 
 def xor_bytes(a: bytes, b: bytes) -> bytes:
     """XOR two byte strings of equal length."""
