@@ -26,7 +26,8 @@ This repo implements cryptographic primitives from first principles: Feistel net
 ## Running tests
 
 ```bash
-# (language-specific instructions will go here)
+/feistel/       "python -m feistel.cipher"
+/stream/        ""
 ```
 
 ## References
